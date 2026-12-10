@@ -175,4 +175,4 @@ L'ancien barème (9 / 6 / 30 / 40 %) reste par ailleurs celui de l'arrêté du 1
 
 ## À propos de Lexio
 
-[Lexio](https://lexio.rent) est un logiciel de location de voiture et d'utilitaire pour les loueurs professionnels : planning, contrats, état des lieux photo, facturation. Essai gratuit de 14 jours, sans carte bancaire.
+[Lexio](https://lexio.rent) est un logiciel de location de voiture et d'utilitaire pour les loueurs professionnels : planning, contrats, état des lieux photo, facturation. Essai gratuit de 14 jours : carte bancaire demandée à l'inscription, aucun débit pendant l'essai.
